@@ -4,7 +4,9 @@
 
 ## 现货杠杆进度
 
-12 月 15 日晚间复核 Jira 和网页版 Lark。现货杠杆 App 已发测试包，群内先测 H5，Web 与 PC 按各自交付节点跟进。12 月 16 日为原定 H5、App 全量提测日，QA 实际接收范围待确认。[现货杠杆主单](https://pm.ethbtc01.com/browse/MILLION-7126) · [PC 接续单](https://pm.ethbtc01.com/browse/MILLION-8243)
+12 月 15 日 iOS、Android 已发测试包，H5 优先测试。12 月 16 日上午群内仍在确认全仓与逐仓平仓交互。 12 月 16 日是 H5、App 全量提测计划日，实际接包批次和主流程走查结果待确认。PC 按独立单跟进。 [现货杠杆主单](https://pm.ethbtc01.com/browse/MILLION-7126) · [网页版 Lark](https://fjpz154g3uwc.jp.larksuite.com/next/messenger/)
+
+12 月 16 日上午已复核网页版 Lark 消息和 Jira 通知。Jira 明细页暂无法实时读取，缺少本轮证据的 Jira 状态、经办人及计数沿用 12 月 15 日晚间核对记录。
 
 | 环节 | 当前状态 | 计划节点 |
 | --- | --- | --- |
@@ -27,11 +29,11 @@
 
 | 顺序 | 事项 | 最新已知状态 | 下一次要确认的事 |
 | --- | --- | --- | --- |
-| 1 | 风控运营后台（M1.4，7 项 P0） | [风险总览测试](https://pm.ethbtc01.com/browse/MILLION-8214) 仍为「测试中」，清月经办。直接关联缺陷 7 张，2 张已关闭、5 张待修。 | 包子跟进 [8220](https://pm.ethbtc01.com/browse/MILLION-8220)、[8221](https://pm.ethbtc01.com/browse/MILLION-8221)、[8240](https://pm.ethbtc01.com/browse/MILLION-8240)、[8241](https://pm.ethbtc01.com/browse/MILLION-8241)、[8242](https://pm.ethbtc01.com/browse/MILLION-8242)，清月按修复批次复测。 |
+| 1 | 风控运营后台（M1.4，7 项 P0） | 12 月 15 日晚间 [风险总览测试](https://pm.ethbtc01.com/browse/MILLION-8214) 为「测试中」。直接关联缺陷 7 张，2 张关闭、5 张待修，待实时复核。 | 复核 [8220](https://pm.ethbtc01.com/browse/MILLION-8220)、[8221](https://pm.ethbtc01.com/browse/MILLION-8221)、[8240](https://pm.ethbtc01.com/browse/MILLION-8240)、[8241](https://pm.ethbtc01.com/browse/MILLION-8241)、[8242](https://pm.ethbtc01.com/browse/MILLION-8242) 的修复进度，由清月按批复测。 |
 | 2 | 股票两融｜平台经营数据后台 | 画师在股票财务群确认整理后台需求，计划下周统一提交技术。 | 核对财务导出字段、客户手续费与内部手续费流水，以及首期交付范围。[需求池单](https://pm.ethbtc01.com/browse/TEST-50) |
 | 3 | 股票现金独立拆分 | 11 月 25 日新增跟进，按股票账户现金独立拆分理解，具体范围待确认。 | 确认现金账户及余额展示、划转、交易可用资金、两融与财务报表的影响，以及负责人和排期。 |
 | 4 | 股票拆股／合股支持 | 11 月 25 日新增跟进，需求范围及交付状态待确认。 | 确认公司行动处理、持仓数量与成本调整、零碎股、在途订单及两融负债适配，以及负责人和排期。 |
-| 5 | CFD 福利单按成交手数累计与解锁 | [活动后端](https://pm.ethbtc01.com/browse/MILLION-8208) 任务完成，[QA](https://pm.ethbtc01.com/browse/MILLION-8209) 测试中。 | 核对累计、跨周期及首笔盈利解锁的验收结果。 |
+| 5 | CFD 福利单按成交手数累计与解锁 | 12 月 16 日 08:53，网页版 Lark 的 Jira 通知显示测试单由「回归测试」转为「测试通过」。 [测试单](https://pm.ethbtc01.com/browse/MILLION-8209) | 确认发布批次、生产启用时间及上线后的回归范围。 |
 | 6 | CFD 财务日志记账币种与余额记录优化 | 新建 [MILLION-8261](https://pm.ethbtc01.com/browse/MILLION-8261)，包子经办，Jira 状态「无」。 | 子良与包子核对记账币种、余额显示和回归范围。 |
 
 本台账归集 15 项 CFD 进行中需求，包括 P0 7 项、P1 5 项、P2 3 项。子良已在开发群请清月跟进走查中的 P0、P1 项，逐项修复结果待确认。 [走查表](https://fjpz154g3uwc.jp.larksuite.com/wiki/O0hGwkeWGiwpsQkPZhdjrSByp2k)
@@ -70,6 +72,8 @@
 互抵平仓主需求仍列在 Lark 进行中视图，返佣兼容子项已上线。M 站多账户和资金划转记录见「已完成事项」。
 
 ## 进展记录
+
+**12 月 16 日上午**　CFD 福利单累计额度与解锁首笔盈利测试通过。现货杠杆全仓／逐仓平仓交互和全量接测范围继续核对。[福利单测试](https://pm.ethbtc01.com/browse/MILLION-8209) · [现货杠杆主单](https://pm.ethbtc01.com/browse/MILLION-7126)
 
 | 更新日期 | 事项 | 已确认变化 | 负责人、下一步与时间 |
 | --- | --- | --- | --- |
