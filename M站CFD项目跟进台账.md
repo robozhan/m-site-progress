@@ -4,14 +4,14 @@
 
 ## 现货杠杆进度
 
-**12 月 17 日下午复核。** 12 月 16 日项目主流程走查通过，火绒确认可进入测试。iOS 已补测试包，12 月 17 日客户端测试仍在进行。 [现货杠杆主单](https://pm.ethbtc01.com/browse/MILLION-7126) · [网页版 Lark](https://fjpz154g3uwc.jp.larksuite.com/next/messenger/)
+**12 月 21 日上午复核。** App 已有测试包，12 月 18 日继续收口逐仓划转的账户选择及入口配置。产品明确支持全仓和逐仓互转。PC 接续单由火绒经办，Jira 通知显示进入「需求开发中」。 Jira 网页查询及工单详情本轮未加载。已从网页版 Lark 的 Jira 通知核对部分流转，未收到新证据的状态保留原核对日期。 [项目主单](https://pm.ethbtc01.com/browse/MILLION-7126) · [网页版 Lark](https://fjpz154g3uwc.jp.larksuite.com/next/messenger/)
 
 | 环节 | 当前状态 | 下一步 |
 | --- | --- | --- |
-| 后端 | [MILLION-7130](https://pm.ethbtc01.com/browse/MILLION-7130)「QA测试中」。 | 复核市价平仓、分笔成交自动还款与全仓预估 MMR。 |
-| Web／PC／H5 | 全量接测范围需按端确认。[PC 接续单](https://pm.ethbtc01.com/browse/MILLION-8243)由火绒经办，Jira「无」。 | 追 PC 交包节点及 H5、Web 的借还款和下单预检表现。 |
-| App | iOS 已补测试包，[iOS](https://pm.ethbtc01.com/browse/MILLION-7127)、[Android](https://pm.ethbtc01.com/browse/MILLION-7128)端侧子单均为「待测试」。 | QA 回填各端实际接包和覆盖范围。 |
-| 测试 | [客户端测试](https://pm.ethbtc01.com/browse/MILLION-7131)「QA测试中」。[iOS 计划委托条件显示缺陷](https://pm.ethbtc01.com/browse/MILLION-8350)由北风经办，「BUG待修复」。 | 雪月、文曦确认计划委托条件及展示回归，并核对全仓借还款 UI。 |
+| 后端 | [MILLION-7130](https://pm.ethbtc01.com/browse/MILLION-7130)上次为「QA测试中」。群内已明确全仓、逐仓可以互转。 | 复核跨仓划转、分笔成交自动还款和全仓预估 MMR。 |
+| Web／PC／H5 | [PC 接续单](https://pm.ethbtc01.com/browse/MILLION-8243)由火绒经办，通知显示已进入「需求开发中」。 | 明确 PC 交付日期，并核对 H5、Web 回归。 |
+| App | 已发测试包，继续收口逐仓划转账户选择、可转数量和入口配置。 | QA 回填各端覆盖并验证划转。 |
+| 测试 | [客户端测试](https://pm.ethbtc01.com/browse/MILLION-7131)上次为「QA测试中」。[iOS 计划委托条件显示缺陷](https://pm.ethbtc01.com/browse/MILLION-8350)上次为「BUG待修复」。 | 雪月、文曦核对计划委托和跨端借还款，再确认回归批次。 |
 
 | 待办 | 需要交付的结果 |
 | --- | --- |
@@ -27,12 +27,13 @@
 
 | 顺序 | 事项 | 最新已知状态 | 下一次要确认的事 |
 | --- | --- | --- | --- |
-| 1 | 风控运营后台（M1.4，7 项 P0） | 平台风险总览测试中，页面当前直接列出 5 张关联缺陷，3 张已关闭、2 张已解决待验证。 [风险总览测试](https://pm.ethbtc01.com/browse/MILLION-8214) | 清月复测经营指标缺项与标准账户持仓精度。 [MILLION-8298](https://pm.ethbtc01.com/browse/MILLION-8298) · [MILLION-8321](https://pm.ethbtc01.com/browse/MILLION-8321) |
-| 2 | 股票两融｜平台经营数据后台 | 画师在股票财务群确认整理后台需求，计划下周统一提交技术。 | 核对财务导出字段、客户手续费与内部手续费流水，以及首期交付范围。[需求池单](https://pm.ethbtc01.com/browse/TEST-50) |
+| 1 | 风控运营后台（M1.4，7 项 P0） | 清月反馈仍有两个小问题，可先组织产品验收，待修复及复测结论。12 月 17 日 Jira 主测试单为「测试中」。 [风险总览测试](https://pm.ethbtc01.com/browse/MILLION-8214) | 确认验收日期，跟进经营指标与持仓精度复测。[MILLION-8298](https://pm.ethbtc01.com/browse/MILLION-8298) · [MILLION-8321](https://pm.ethbtc01.com/browse/MILLION-8321) |
+| 2 | 股票两融｜平台经营数据后台 | 画师在财务群已确认整理需求，提交技术时间待核。 | 核对财务导出、手续费流水与首期交付范围。 [需求池单](https://pm.ethbtc01.com/browse/TEST-50) |
 | 3 | 股票现金独立拆分 | 11 月 25 日新增跟进，按股票账户现金独立拆分理解，具体范围待确认。 | 确认现金账户及余额展示、划转、交易可用资金、两融与财务报表的影响，以及负责人和排期。 |
 | 4 | 股票拆股／合股支持 | 11 月 25 日新增跟进，需求范围及交付状态待确认。 | 确认公司行动处理、持仓数量与成本调整、零碎股、在途订单及两融负债适配，以及负责人和排期。 |
-| 5 | E 站 CFD 历史财务流水 | E 站历史流水待补，后端已修复新流水的配平逻辑，待补数后由财务复核。 | 包子确认同步与补数批次，财务核对补账结果。 [CFD 财务对接群](https://fjpz154g3uwc.jp.larksuite.com/next/messenger/) |
-| 6 | CFD 财务日志记账币种与余额记录优化 | [MILLION-8261](https://pm.ethbtc01.com/browse/MILLION-8261)由包子经办，12 月 17 日 Jira 实时核对为「无」。 | 子良与包子核对记账币种、余额展示和回归范围。 |
+| 5 | E 站 CFD 历史财务流水 | E 站历史流水待补，待同步后复核。 | 包子确认同步与补数批次，财务核对补账结果。 [CFD 财务对接群](https://fjpz154g3uwc.jp.larksuite.com/next/messenger/) |
+| 6 | CFD 财务日志记账币种与余额记录优化 | 12 月 18 日包子确认财务日志优化已部署 M 站测试环境，等待清月接测。Jira 通知记录工单进入「需求开发中」。 [MILLION-8261](https://pm.ethbtc01.com/browse/MILLION-8261) | 子良与清月核对记账币种、余额字段及历史数据回归。 |
+| 7 | E 站同步 M 站 CFD 代码 | E 站同步 M 站 CFD 代码已拆单。研发通知状态均为「无」，QA 为「待测试设计」。前端单经办为火绒，通知记录计划开始时间 12 月 21 日。 [后端](https://pm.ethbtc01.com/browse/EAGLEX-797) · [Android](https://pm.ethbtc01.com/browse/EAGLEX-798) · [iOS](https://pm.ethbtc01.com/browse/EAGLEX-799) · [前端](https://pm.ethbtc01.com/browse/EAGLEX-800) · [QA](https://pm.ethbtc01.com/browse/EAGLEX-801) | 子良核对各端同步分支及测试批次，财务历史流水待同步完成后复核。 |
 
 本台账归集 15 项 CFD 进行中需求，包括 P0 7 项、P1 5 项、P2 3 项。子良已在开发群请清月跟进走查中的 P0、P1 项，逐项修复结果待确认。 [走查表](https://fjpz154g3uwc.jp.larksuite.com/wiki/O0hGwkeWGiwpsQkPZhdjrSByp2k)
 
@@ -71,6 +72,8 @@
 互抵平仓主需求仍列在 Lark 进行中视图，返佣兼容子项已上线。M 站多账户和资金划转记录见「已完成事项」。
 
 ## 进展记录
+
+**2026-12-21 上午**　现货杠杆 App 继续测试，PC 接续单进入「需求开发中」，交包日待确认。CFD 财务日志优化已部署 M 站测试环境，等待 QA 回归。E 站同步 M 站 CFD 代码已拆分为 4 张研发单和 1 张 QA 单。CFD 风控后台可先组织产品验收，仍有 2 个问题待修复或验证。 [网页版 Lark](https://fjpz154g3uwc.jp.larksuite.com/next/messenger/)
 
 **2026-12-17 下午**　平台风险总览测试中，页面当前直接列出 5 张关联缺陷，3 张已关闭、2 张已解决待验证。清月复测经营指标缺项与标准账户持仓精度。 [MILLION-8298](https://pm.ethbtc01.com/browse/MILLION-8298) · [MILLION-8321](https://pm.ethbtc01.com/browse/MILLION-8321) 福利单按手数累计及首笔盈利解锁已发布，溪霏在福利单群确认已发生产。Jira 测试通过，PX 同步和生产复核待确认。 12 月 17 日，嘟嘟将新增 CFD 手数需求交给溪霏先看后端，前端待拉入。 [网页版 Lark](https://fjpz154g3uwc.jp.larksuite.com/next/messenger/)
 
@@ -156,6 +159,14 @@
 | 2026-12-15 | 现货杠杆 PC 前端 | 核对 12 月 14 日晚建立的 PC 接续单。 | 泽凯确认经办，需核 PC 交包与联调批次。 [接续单](https://pm.ethbtc01.com/browse/MILLION-8243) · [原 PC 单](https://pm.ethbtc01.com/browse/MILLION-8193) |
 
 ## 前一日处理事项
+
+### 2026-12-20
+
+- 12 月 20 日更新跟单兼容 PRD 至 V2.53，整理业务规则与章节。 [跟单兼容 PRD](https://fjpz154g3uwc.jp.larksuite.com/wiki/FlLVwjfMWiavXTkgvu7j3eWPpjc)
+
+### 2026-12-18（上一个工作日）
+
+- 12 月 18 日确认现货杠杆 PC 进入开发、股票两融补发测试包、CFD 财务日志优化部署测试环境。代理商 H5 确认测试无问题，等 App 发版。 [现货杠杆 PC](https://pm.ethbtc01.com/browse/MILLION-8243) · [CFD 财务日志优化](https://pm.ethbtc01.com/browse/MILLION-8261)
 
 ### 2026-12-16
 
