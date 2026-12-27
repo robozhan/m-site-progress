@@ -4,14 +4,14 @@
 
 ## 现货杠杆进度
 
-核对时间为 **2026 年 12 月 26 日上午（北京时间）**。已打开 [MILLION-8673](https://pm.ethbtc01.com/browse/MILLION-8673) 核对优先级和经办人。Jira 批量查询及部分工单详情超时，其余当期流转取自网页版 Lark 的 Jira 通知，旧状态保留原核对日期。 12 月 25 日已发 iOS、Android 新测试包，H5 和新包进入设计走查。产品需确认提额入口是否取消，后端与 QA 核对杠杆字段返回及错误码。 [现货杠杆项目主单](https://pm.ethbtc01.com/browse/MILLION-7126)
+核对时间为 **2026 年 12 月 28 日凌晨（北京时间）**。通过 Jira 网页复核 40 张重点工单，另核对 M 站及 E 站自 12 月 26 日 09:50 起更新的 60 张工单，并结合网页版 Lark 项目群确认业务口径。 [客户端测试](https://pm.ethbtc01.com/browse/MILLION-7131)和 [后端](https://pm.ethbtc01.com/browse/MILLION-7130)均为「QA测试中」，[PC 接续单](https://pm.ethbtc01.com/browse/MILLION-8243)仍在开发。H5 提额入口缺陷 [MILLION-8817](https://pm.ethbtc01.com/browse/MILLION-8817) 已关闭。12 月 26 日子良确认强平后小额留债与重复触发口径。
 
 | 环节 | 当前状态 | 下一步 |
 | --- | --- | --- |
-| 后端 | [MILLION-7130](https://pm.ethbtc01.com/browse/MILLION-7130)上次为「QA测试中」。群内已明确全仓、逐仓可以互转。 | 复核跨仓划转、分笔成交自动还款和全仓预估 MMR。 |
-| Web／PC／H5 | [PC 接续单](https://pm.ethbtc01.com/browse/MILLION-8243)由火绒经办，通知显示已进入「需求开发中」。 | 明确 PC 交付日期，并核对 H5、Web 回归。 |
+| 后端 | [MILLION-7130](https://pm.ethbtc01.com/browse/MILLION-7130)「QA测试中」。12 月 26 日已确认强平尾差规则。平仓后账户净资产为正，剩余资产不足最小交易额时按正常留债处理。符合风险恢复条件后结束强平接管。再次触发时若无可处置资产，持续监控，不重复发起强平或收取强平费。 | 云锦与测试核对强平后的正常留债及错误码。 |
+| Web／PC／H5 | [PC 接续单](https://pm.ethbtc01.com/browse/MILLION-8243)由火绒经办，仍在开发。[H5 提额入口缺陷](https://pm.ethbtc01.com/browse/MILLION-8817)已关闭。 | 核对 PC 交包日及 H5 回归。 |
 | App | 12 月 25 日已发 iOS、Android 新测试包，可与 H5 同步设计走查。 | 文曦、雪月确认新包覆盖并复测划转、委托和借还款。 |
-| 测试 | [客户端测试](https://pm.ethbtc01.com/browse/MILLION-7131)上次为「QA测试中」。[MILLION-8817](https://pm.ethbtc01.com/browse/MILLION-8817) 已提出提额入口口径问题。 | 子良与火绒确认 [MILLION-8817](https://pm.ethbtc01.com/browse/MILLION-8817) 的提额入口口径，文曦和雪月回归各端，火绒确认 PC 交包日。 |
+| 测试 | [客户端测试](https://pm.ethbtc01.com/browse/MILLION-7131)「QA测试中」。[iOS 计划委托缺陷](https://pm.ethbtc01.com/browse/MILLION-8350)已关闭。 | 文曦、雪月补测强平结束、正常留债、再次触及强平线三类边界。火绒确认 PC 交包日，云锦与 QA 对齐错误码。 |
 
 | 待办 | 需要交付的结果 |
 | --- | --- |
@@ -32,10 +32,10 @@
 | 3 | 股票现金独立拆分 | 11 月 25 日新增跟进，按股票账户现金独立拆分理解，具体范围待确认。 | 确认现金账户及余额展示、划转、交易可用资金、两融与财务报表的影响，以及负责人和排期。 |
 | 4 | 股票拆股／合股支持 | 11 月 25 日新增跟进，需求范围及交付状态待确认。 | 确认公司行动处理、持仓数量与成本调整、零碎股、在途订单及两融负债适配，以及负责人和排期。 |
 | 5 | E 站 CFD 历史财务流水 | E 站历史流水待补，待同步后复核。 | 包子确认同步与补数批次，财务核对补账结果。 [CFD 财务对接群](https://fjpz154g3uwc.jp.larksuite.com/next/messenger/) |
-| 6 | CFD 财务日志记账币种与余额记录优化 | 12 月 18 日包子确认财务日志优化已部署 M 站测试环境，等待清月接测。Jira 通知记录工单进入「需求开发中」。 [MILLION-8261](https://pm.ethbtc01.com/browse/MILLION-8261) | 子良与清月核对记账币种、余额字段及历史数据回归。 |
+| 6 | CFD 财务日志记账币种与余额记录优化 | 清月 12 月 23 日在 CFD 开发群确认 M 站测试环境就绪，请子良验收。[MILLION-8261](https://pm.ethbtc01.com/browse/MILLION-8261) 仍为「需求开发中」。 | 子良安排币种、余额和历史流水验收，清月回填结果。 |
 | 7 | E 站同步 M 站 CFD 代码 | 火绒的前端单 [EAGLEX-800](https://pm.ethbtc01.com/browse/EAGLEX-800) 已转「待测试」，QA 单 [EAGLEX-801](https://pm.ethbtc01.com/browse/EAGLEX-801) 已进入「测试中」。 | 子良和清月确认覆盖范围、回归与发布计划，包子同步历史流水补数。 |
-| 8 | 福利单门槛逻辑补充 | 12 月 25 日文曦完成回归，[MILLION-8456](https://pm.ethbtc01.com/browse/MILLION-8456) 转「测试通过」。 [开发单](https://pm.ethbtc01.com/browse/MILLION-8416) | 子良与溪霏、文曦确认正式发布批次、PX 同步与上线回归。 |
-| 9 | 福利单阶梯发放与盈利结算 | [MILLION-8673](https://pm.ethbtc01.com/browse/MILLION-8673) 前端泽凯，High。网页版 [福利单阶梯发放与盈利结算 PRD V2.11](https://fjpz154g3uwc.jp.larksuite.com/wiki/TjZBwirHsi1Pw0kY3hDjAjO4pxf)。 | 子良和泽凯、溪霏、文曦对齐分工和交付节点。 |
+| 8 | 福利单门槛逻辑补充 | [QA 单](https://pm.ethbtc01.com/browse/MILLION-8456)「测试通过」，[开发单](https://pm.ethbtc01.com/browse/MILLION-8416)「待测试」。 | 子良与溪霏、文曦核对批次、PX 同步及上线回归。 |
+| 9 | 福利单阶梯发放与盈利结算 | 福利单群已同步阶梯发放评审结论，明确熊一负责测试。[MILLION-8673](https://pm.ethbtc01.com/browse/MILLION-8673) 为「无」，沿用上次核实的泽凯和 High 优先级。[福利单阶梯发放与盈利结算 PRD V2.11](https://fjpz154g3uwc.jp.larksuite.com/wiki/TjZBwirHsi1Pw0kY3hDjAjO4pxf) | 子良将评审结论回填 PRD，与泽凯、溪霏和熊一确认研发排期、测试单及首轮用例。 |
 
 本台账归集 15 项 CFD 进行中需求，包括 P0 7 项、P1 5 项、P2 3 项。子良已在开发群请清月跟进走查中的 P0、P1 项，逐项修复结果待确认。 [走查表](https://fjpz154g3uwc.jp.larksuite.com/wiki/O0hGwkeWGiwpsQkPZhdjrSByp2k)
 
@@ -74,6 +74,8 @@
 互抵平仓主需求仍列在 Lark 进行中视图，返佣兼容子项已上线。M 站多账户和资金划转记录见「已完成事项」。
 
 ## 进展记录
+
+**2026-12-28 凌晨**　清月 12 月 23 日在 CFD 开发群确认 M 站测试环境就绪，请子良验收。[MILLION-8261](https://pm.ethbtc01.com/browse/MILLION-8261) 仍为「需求开发中」。 福利单群已同步阶梯发放评审结论，明确熊一负责测试。[MILLION-8673](https://pm.ethbtc01.com/browse/MILLION-8673) 为「无」，沿用上次核实的泽凯和 High 优先级。[福利单阶梯发放与盈利结算 PRD V2.11](https://fjpz154g3uwc.jp.larksuite.com/wiki/TjZBwirHsi1Pw0kY3hDjAjO4pxf) 评审确认报名按同一 UID 下 CFD 账户合计余额定档，发放时再按参与账户当期资金校验对应档位。
 
 **2026-12-26 上午**　12 月 21 日清月将 [MILLION-8214](https://pm.ethbtc01.com/browse/MILLION-8214) 更新为「测试通过」。 火绒的前端单 [EAGLEX-800](https://pm.ethbtc01.com/browse/EAGLEX-800) 已转「待测试」，QA 单 [EAGLEX-801](https://pm.ethbtc01.com/browse/EAGLEX-801) 已进入「测试中」。 12 月 25 日文曦完成回归，[MILLION-8456](https://pm.ethbtc01.com/browse/MILLION-8456) 转「测试通过」。 已核对 [MILLION-8673](https://pm.ethbtc01.com/browse/MILLION-8673) 的 Jira 优先级为 High，经办人为泽凯。
 
@@ -164,6 +166,15 @@
 | 2026-12-15 | 现货杠杆 PC 前端 | 核对 12 月 14 日晚建立的 PC 接续单。 | 泽凯确认经办，需核 PC 交包与联调批次。 [接续单](https://pm.ethbtc01.com/browse/MILLION-8243) · [原 PC 单](https://pm.ethbtc01.com/browse/MILLION-8193) |
 
 ## 前一日处理事项
+
+### 2026-12-27
+
+本轮复核范围内，未见现货杠杆或 CFD 重点工单在 12 月 27 日流转。
+
+### 2026-12-26
+
+- 12 月 26 日已确认强平尾差规则。平仓后账户净资产为正，剩余资产不足最小交易额时按正常留债处理。符合风险恢复条件后结束强平接管。再次触发时若无可处置资产，持续监控，不重复发起强平或收取强平费。
+- 文曦、雪月继续现货杠杆客户端测试。[MILLION-7131](https://pm.ethbtc01.com/browse/MILLION-7131)
 
 ### 2026-12-25
 

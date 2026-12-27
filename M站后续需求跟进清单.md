@@ -1,6 +1,6 @@
 # M 站后续需求跟进清单
 
-2026 年 12 月 26 日上午更新。Lark 决策表共有 145 条有标题的需求。132 项纳入后续跟进，11 项已有对应 Jira，2 项为合并或不做记录。
+2026 年 12 月 28 日凌晨（北京时间）复核，条目与 12 月 26 日一致。Lark 决策表共有 145 条有标题的需求。132 项纳入后续跟进，11 项已有对应 Jira，2 项为合并或不做记录。
 
 ## P0 重点跟进
 
@@ -15,4 +15,4 @@ P0 最新为 41 项，Lark 排期 0–4 分别为 5、18、11、6、1 项。 32 
 | 4 | 0 | 1 | 1 |
 
 - 顺序 0 的 5 项为 AI 超级交易员跟单、AI 基金入口、资产分期解锁、代理商分代交易明细权限、理财 H5 返回优化。AI 超级交易员 App 前端已进入开发。
-- 其它档位和项目节点可从 [Lark 决策表](https://fjpz154g3uwc.jp.larksuite.com/wiki/HUSywYo2ViPNsdkY88Jj8V97p9n?table=tblSUL9DSrRK9Ory&view=vewGJnQcDB) 与 [产品需求任务清单](产品需求任务清单_2026-12-26.md) 查看。
+- 其它档位和项目节点可从 [Lark 决策表](https://fjpz154g3uwc.jp.larksuite.com/wiki/HUSywYo2ViPNsdkY88Jj8V97p9n?table=tblSUL9DSrRK9Ory&view=vewGJnQcDB) 与 [产品需求任务清单](产品需求任务清单_2026-12-28.md) 查看。
